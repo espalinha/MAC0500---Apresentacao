@@ -1,0 +1,108 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{teethdreamer}{misc}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=9aa78fab0df6a248376149fe20f78de3}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Chenfan},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92ed0aee3b1f347b95678c48f3b664c6}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhentao},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8e34231ba9b9318aa75b42a62d10fba4}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Yuan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51db01a6dc96f3a3d771bb5f356b5c6b}{%
+           family={Dou},
+           familyi={D\bibinitperiod},
+           given={Yulong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ef362b6cd6cf68328c71160057ed444e}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Jiamin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49e23b5e203047ab320fc1cc2c2aa48b}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jiepeng},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d21699b738745ad6f425fe779e5ae7e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Minjiao},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4be3a7080769a01b5a9027ae92b8c440}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Dinggang},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca5b827f57c9b5f2cfda12dd151946e3}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={Zhiming},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{fullhash}{ca26e2b3118f5a0f7c5786fc9b265c66}
+      \strng{bibnamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authorbibnamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authornamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authorfullhash}{ca26e2b3118f5a0f7c5786fc9b265c66}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{title}{TeethDreamer: 3D Teeth Reconstruction from Five Intra-oral Photographs}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2407.11419
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2407.11419
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2407.11419
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,15 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'apresentacao_meio.blg'
+[68] biber:340> INFO - === sex jun 26, 2026, 23:14:19
+[82] Biber.pm:419> INFO - Reading 'apresentacao_meio.bcf'
+[135] Biber.pm:979> INFO - Found 1 citekeys in bib section 0
+[146] Biber.pm:4419> INFO - Processing section 0
+[155] Biber.pm:4610> INFO - Looking for bibtex file 'bibliografia.bib' for section 0
+[156] bibtex.pm:1713> INFO - LaTeX decoding ...
+[158] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliografia.bib'
+[198] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[198] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[198] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[198] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[205] bbl.pm:660> INFO - Writing 'apresentacao_meio.bbl' with encoding 'UTF-8'
+[206] bbl.pm:763> INFO - Output to apresentacao_meio.bbl
