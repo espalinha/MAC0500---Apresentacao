@@ -1,0 +1,217 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{Hunyuan3D}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8af795fd92818f81213c905fa64789ac}{%
+           family={Team},
+           familyi={T\bibinitperiod},
+           given={Tencent\bibnamedelima Hunyuan3D},
+           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8af795fd92818f81213c905fa64789ac}
+      \strng{fullhash}{8af795fd92818f81213c905fa64789ac}
+      \strng{bibnamehash}{8af795fd92818f81213c905fa64789ac}
+      \strng{authorbibnamehash}{8af795fd92818f81213c905fa64789ac}
+      \strng{authornamehash}{8af795fd92818f81213c905fa64789ac}
+      \strng{authorfullhash}{8af795fd92818f81213c905fa64789ac}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{title}{Hunyuan3D 2.5: Towards High-Fidelity 3D Assets Generation with Ultimate Details}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2506.16504
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2506.16504
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2506.16504
+      \endverb
+    \endentry
+    \entry{microsoft}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=a9fe9bd64bc186216b0cfeb98d0446aa}{%
+           family={Xiang},
+           familyi={X\bibinitperiod},
+           given={Jianfeng},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2cbf96159afd586d7fef083ea8fb9ed}{%
+           family={Lv},
+           familyi={L\bibinitperiod},
+           given={Zelong},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ff1f7d79501e7523497a086b2d5b634}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Sicheng},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6d8b6548edf7f293d0d08a8a4662cd40}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=538ba946f36cc449e09b5eef8456b67f}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Ruicheng},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e6584898df05b7a864ee2c79695b013}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Bowen},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8ff1228cc4422c31e97a0f5e9dc2940}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Dong},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b6ba5cb4dbf1a848a74470f8588464df}{%
+           family={Tong},
+           familyi={T\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=164bcc366a0366eb11140af891f0d1dd}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Jiaolong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cc895462a2b87eba8dcfa15ab0b44168}
+      \strng{fullhash}{60b77ddecd5400f8e33f73300f93dc58}
+      \strng{bibnamehash}{cc895462a2b87eba8dcfa15ab0b44168}
+      \strng{authorbibnamehash}{cc895462a2b87eba8dcfa15ab0b44168}
+      \strng{authornamehash}{cc895462a2b87eba8dcfa15ab0b44168}
+      \strng{authorfullhash}{60b77ddecd5400f8e33f73300f93dc58}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2412.01506}
+      \field{title}{Structured 3D Latents for Scalable and Versatile 3D Generation}
+      \field{year}{2024}
+      \true{nocite}
+    \endentry
+    \entry{teethdreamer}{misc}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=9aa78fab0df6a248376149fe20f78de3}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Chenfan},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92ed0aee3b1f347b95678c48f3b664c6}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhentao},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8e34231ba9b9318aa75b42a62d10fba4}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Yuan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51db01a6dc96f3a3d771bb5f356b5c6b}{%
+           family={Dou},
+           familyi={D\bibinitperiod},
+           given={Yulong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ef362b6cd6cf68328c71160057ed444e}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Jiamin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49e23b5e203047ab320fc1cc2c2aa48b}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jiepeng},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d21699b738745ad6f425fe779e5ae7e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Minjiao},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4be3a7080769a01b5a9027ae92b8c440}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Dinggang},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca5b827f57c9b5f2cfda12dd151946e3}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={Zhiming},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{fullhash}{ca26e2b3118f5a0f7c5786fc9b265c66}
+      \strng{bibnamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authorbibnamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authornamehash}{215e271862ce0bce9ee001b653fd0ec2}
+      \strng{authorfullhash}{ca26e2b3118f5a0f7c5786fc9b265c66}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{title}{TeethDreamer: 3D Teeth Reconstruction from Five Intra-oral Photographs}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2407.11419
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2407.11419
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2407.11419
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

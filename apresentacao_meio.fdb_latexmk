@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber apresentacao_meio"] 1782526459.17223 "apresentacao_meio.bcf" "apresentacao_meio.bbl" "apresentacao_meio" 1782526470.84984 0
-  "apresentacao_meio.bcf" 1782526470.60814 115958 1c6ab540c9930725858702b1d83a08cb "pdflatex"
+["biber apresentacao_meio"] 1782695232.19465 "apresentacao_meio.bcf" "apresentacao_meio.bbl" "apresentacao_meio" 1782695242.8321 0
+  "apresentacao_meio.bcf" 1782695242.59156 115958 1c6ab540c9930725858702b1d83a08cb "pdflatex"
   "bibliografia.bib" 1781970924.04356 3275 0e2108df3137348202c22047c518d019 ""
   (generated)
   "apresentacao_meio.bbl"
   "apresentacao_meio.blg"
   (rewritten before read)
-["pdflatex"] 1782526467.2342 "apresentacao_meio.tex" "apresentacao_meio.pdf" "apresentacao_meio" 1782526470.85015 0
+["pdflatex"] 1782695239.52824 "apresentacao_meio.tex" "apresentacao_meio.pdf" "apresentacao_meio" 1782695242.83243 0
   "/etc/texmf/web2c/texmf.cnf" 1753483732.63501 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_4mrx7q.enc" 1667852677 3256 6178e376d35f130bc489820dbd24d725 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_cb34qf.enc" 1667852677 3498 97969c5bc9b87f369104f937c6467737 ""
@@ -468,13 +468,12 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1781914071.52641 5349413 046856ee3e43ff75d057e91c15ab5c94 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1778114330 6831137 aa00e5d642719d6bf4271424ec4cd67a ""
-  "apresentacao_meio.aux" 1782526470.60214 4439 4df19ed70bacc87ddebc7b7aecdf2745 "pdflatex"
-  "apresentacao_meio.bbl" 1782526460.0061 3651 99969e7a891dcd2433149f55b6606155 "biber apresentacao_meio"
-  "apresentacao_meio.nav" 1782526470.60914 2433 70e47f2f20654d071f874fec8066771e "pdflatex"
-  "apresentacao_meio.out" 1782526470.60414 630 be4082a5e4755d25747f3e4d2f50642c "pdflatex"
-  "apresentacao_meio.run.xml" 1782526470.60914 2688 91563ab6484f399f71f83b4b72ea7ab4 "pdflatex"
-  "apresentacao_meio.tex" 1782526452.76987 9751 1afcee81bb52c0ec0612e04447fa5704 ""
-  "apresentacao_meio.toc" 1782526470.60914 277 1d6d2a5765fe75649fcb250bc6f8f3c4 "pdflatex"
+  "apresentacao_meio.aux" 1782695242.58556 2256 9c5b5fedd06fbd081a7de7ba7bf749f6 "pdflatex"
+  "apresentacao_meio.bbl" 1782695232.91124 3651 99969e7a891dcd2433149f55b6606155 "biber apresentacao_meio"
+  "apresentacao_meio.nav" 1782695242.59256 1075 758d7de950db16461a0fa68ff321f566 "pdflatex"
+  "apresentacao_meio.out" 1782695242.58756 93 aea4b6a8ae45636c75679c2f0dfa4493 "pdflatex"
+  "apresentacao_meio.run.xml" 1782695242.59256 2688 91563ab6484f399f71f83b4b72ea7ab4 "pdflatex"
+  "apresentacao_meio.tex" 1782695222.71191 9039 7a9fbe87027da02b51d8c7779b37f46a ""
   "beamer-ime.bbx" 1781913345.51586 1854 86052c215089d3be6e849a48c698ee28 ""
   "beamer-ime.cbx" 1781913345.51586 276 388034e3ec131ca3b06890541ec47054 ""
   "beamer-ime.dbx" 1781913345.51586 180 4f840b3b188f5afa2b03b7e67ca2d78c ""

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.6)  26 JUN 2026 23:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.6)  28 JUN 2026 22:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2039,6 +2039,14 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\\' on input line 80.
 
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 80.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 80.
+
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
@@ -2325,22 +2333,22 @@ LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/n' will be
 Overfull \vbox (45.45285pt too high) detected at line 139
  []
 
-<logos/bg-ime.pdf, id=37, 651.93562pt x 368.12527pt>
+<logos/bg-ime.pdf, id=17, 651.93562pt x 368.12527pt>
 File: logos/bg-ime.pdf Graphic file (type pdf)
 <use logos/bg-ime.pdf>
 Package pdftex.def Info: logos/bg-ime.pdf  used on input line 139.
 (pdftex.def)             Requested size: 398.34663pt x 256.09067pt.
-<logos/ime-logo.pdf, id=38, 112.99214pt x 42.67944pt>
+<logos/ime-logo.pdf, id=18, 112.99214pt x 42.67944pt>
 File: logos/ime-logo.pdf Graphic file (type pdf)
 <use logos/ime-logo.pdf>
 Package pdftex.def Info: logos/ime-logo.pdf  used on input line 139.
 (pdftex.def)             Requested size: 39.73059pt x 15.00731pt.
-<logos/usp-logo.pdf, id=39, 741.33965pt x 300.60306pt>
+<logos/usp-logo.pdf, id=19, 741.33965pt x 300.60306pt>
 File: logos/usp-logo.pdf Graphic file (type pdf)
 <use logos/usp-logo.pdf>
 Package pdftex.def Info: logos/usp-logo.pdf  used on input line 139.
 (pdftex.def)             Requested size: 24.67128pt x 10.00504pt.
-<logos/cc-by.pdf, id=40, 90.3375pt x 31.61812pt>
+<logos/cc-by.pdf, id=20, 90.3375pt x 31.61812pt>
 File: logos/cc-by.pdf Graphic file (type pdf)
 <use logos/cc-by.pdf>
 Package pdftex.def Info: logos/cc-by.pdf  used on input line 139.
@@ -2352,24 +2360,23 @@ Overfull \hbox (87.63496pt too wide) has occurred while \output is active
 
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_mfadfl.enc} <./logos/bg-ime.pdf> <./logos/ime-logo.pdf> <./logos/usp-logo.pdf> <./logos/cc-by.pdf>] (./apresentacao_meio.toc
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_mfadfl.enc} <./logos/bg-ime.pdf> <./logos/ime-logo.pdf> <./logos/usp-logo.pdf> <./logos/cc-by.pdf>]
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
-(Font)              scaled to size 10.95pt on input line 2.
-) (./apresentacao_meio.toc)
-LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
-(Font)              scaled to size 14.4pt on input line 141.
+(Font)              scaled to size 14.4pt on input line 151.
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/n' will be
-(Font)              scaled to size 14.4pt on input line 141.
+(Font)              scaled to size 14.4pt on input line 151.
+
+Overfull \vbox (14.91405pt too high) detected at line 151
+ []
+
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
-(Font)              scaled to size 4.0pt on input line 141.
+(Font)              scaled to size 4.0pt on input line 151.
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/n' will be
-(Font)              scaled to size 4.0pt on input line 141.
+(Font)              scaled to size 4.0pt on input line 151.
 [2
 
-] [3
-
 ]
-<imagens/direita.jpg, id=106, 6022.5pt x 4015.0pt>
+<imagens/direita.jpg, id=74, 6022.5pt x 4015.0pt>
 File: imagens/direita.jpg Graphic file (type jpg)
 <use imagens/direita.jpg>
 Package pdftex.def Info: imagens/direita.jpg  used on input line 165.
@@ -2388,137 +2395,127 @@ LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
 (Font)              scaled to size 12.0pt on input line 165.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
 (Font)              scaled to size 12.0pt on input line 165.
-<imagens/pan.JPG, id=107, 1461.2994pt x 726.3135pt>
+<imagens/pan.JPG, id=75, 1461.2994pt x 726.3135pt>
 File: imagens/pan.JPG Graphic file (type jpg)
 <use imagens/pan.JPG>
 Package pdftex.def Info: imagens/pan.JPG  used on input line 165.
 (pdftex.def)             Requested size: 183.23538pt x 91.06602pt.
-[4
+[3
 
- <./imagens/direita.jpg> <./imagens/pan.JPG>] (./apresentacao_meio.toc) (./apresentacao_meio.toc) [5
-
-] [6
-
-] (./apresentacao_meio.toc) (./apresentacao_meio.toc) [7
-
-]
-LaTeX Font Info:    Trying to load font information for TS1+LibertinusSans-TLF on input line 211.
+ <./imagens/direita.jpg> <./imagens/pan.JPG>]
+LaTeX Font Info:    Trying to load font information for TS1+LibertinusSans-TLF on input line 185.
 (/usr/share/texlive/texmf-dist/tex/latex/libertinus-type1/TS1LibertinusSans-TLF.fd
 File: TS1LibertinusSans-TLF.fd 2022/11/07 (autoinst) Font definitions for TS1/LibertinusSans-TLF.
 )
 LaTeX Font Info:    Font shape `TS1/LibertinusSans-TLF/b/n' will be
-(Font)              scaled to size 12.0pt on input line 211.
+(Font)              scaled to size 12.0pt on input line 185.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `LibertinusSans-TLF' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<imagens/001_upper.png, id=139, 1003.75pt x 1003.75pt>
+<imagens/001_upper.png, id=81, 1003.75pt x 1003.75pt>
 File: imagens/001_upper.png Graphic file (type png)
 <use imagens/001_upper.png>
-Package pdftex.def Info: imagens/001_upper.png  used on input line 211.
+Package pdftex.def Info: imagens/001_upper.png  used on input line 185.
 (pdftex.def)             Requested size: 183.23538pt x 183.22498pt.
-<imagens/001_lower.png, id=140, 1003.75pt x 1003.75pt>
+<imagens/001_lower.png, id=82, 1003.75pt x 1003.75pt>
 File: imagens/001_lower.png Graphic file (type png)
 <use imagens/001_lower.png>
-Package pdftex.def Info: imagens/001_lower.png  used on input line 211.
+Package pdftex.def Info: imagens/001_lower.png  used on input line 185.
 (pdftex.def)             Requested size: 183.23538pt x 183.22498pt.
 
-Overfull \vbox (52.87881pt too high) detected at line 211
+Overfull \vbox (52.87881pt too high) detected at line 185
  []
 
-[8
+[4
 
 {/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_4mrx7q.enc} <./imagens/001_upper.png (PNG copy)> <./imagens/001_lower.png (PNG copy)>]
-<imagens/1832_lower_cond_000_000_000_000.png, id=147, 4111.36pt x 256.96pt>
+<imagens/1832_lower_cond_000_000_000_000.png, id=89, 4111.36pt x 256.96pt>
 File: imagens/1832_lower_cond_000_000_000_000.png Graphic file (type png)
 <use imagens/1832_lower_cond_000_000_000_000.png>
-Package pdftex.def Info: imagens/1832_lower_cond_000_000_000_000.png  used on input line 226.
+Package pdftex.def Info: imagens/1832_lower_cond_000_000_000_000.png  used on input line 200.
 (pdftex.def)             Requested size: 366.47078pt x 22.9019pt.
-[9
+[5
 
  <./imagens/1832_lower_cond_000_000_000_000.png (PNG copy)>]
-<imagens/o_que_temos.jpeg, id=153, 750.805pt x 323.2075pt>
+<imagens/o_que_temos.jpeg, id=95, 750.805pt x 323.2075pt>
 File: imagens/o_que_temos.jpeg Graphic file (type jpg)
 <use imagens/o_que_temos.jpeg>
-Package pdftex.def Info: imagens/o_que_temos.jpeg  used on input line 243.
+Package pdftex.def Info: imagens/o_que_temos.jpeg  used on input line 217.
 (pdftex.def)             Requested size: 183.23538pt x 78.8783pt.
-<imagens/gerado.jpeg, id=154, 741.77126pt x 256.96pt>
+<imagens/gerado.jpeg, id=96, 741.77126pt x 256.96pt>
 File: imagens/gerado.jpeg Graphic file (type jpg)
 <use imagens/gerado.jpeg>
-Package pdftex.def Info: imagens/gerado.jpeg  used on input line 243.
+Package pdftex.def Info: imagens/gerado.jpeg  used on input line 217.
 (pdftex.def)             Requested size: 183.23538pt x 63.47527pt.
-[10
+[6
 
- <./imagens/o_que_temos.jpeg> <./imagens/gerado.jpeg>] (./apresentacao_meio.toc) (./apresentacao_meio.toc) [11
-
-] [12
-
-] (./apresentacao_meio.toc) (./apresentacao_meio.toc) [13
+ <./imagens/o_que_temos.jpeg> <./imagens/gerado.jpeg>] [7
 
 ]
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
-(Font)              scaled to size 7.0pt on input line 267.
+(Font)              scaled to size 7.0pt on input line 239.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
-(Font)              scaled to size 5.0pt on input line 267.
+(Font)              scaled to size 5.0pt on input line 239.
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/it' will be
-(Font)              scaled to size 10.0pt on input line 267.
-LaTeX Font Info:    Trying to load font information for T1+SourceCodePro-TLF on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
+LaTeX Font Info:    Trying to load font information for T1+SourceCodePro-TLF on input line 239.
 (/usr/share/texlive/texmf-dist/tex/latex/sourcecodepro/T1SourceCodePro-TLF.fd
 File: T1SourceCodePro-TLF.fd 2018/02/18 (autoinst) Font definitions for T1/SourceCodePro-TLF.
 )
 LaTeX Font Info:    Font shape `T1/SourceCodePro-TLF/m/n' will be
-(Font)              scaled to size 8.50006pt on input line 267.
+(Font)              scaled to size 8.50006pt on input line 239.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `SourceCodePro-TLF' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/sc' will be
-(Font)              scaled to size 10.0pt on input line 267.
+(Font)              scaled to size 10.0pt on input line 239.
 (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
 File: se-pdfdoc.def 2019/11/29 v1.12 stringenc: PDFDocEncoding
 ) (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-utf8.def
 File: se-utf8.def 2019/11/29 v1.12 stringenc: UTF-8
-) [14
+) [8
 
 {/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinust1math/libusSYM.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_hvvyjb.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/sourcecodepro/a_lutrty.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_cb34qf.enc}]
 \tf@nav=\write8
@@ -2536,24 +2533,24 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2021/03/21>
  ***********
 Package rerunfilecheck Info: File `apresentacao_meio.out' has not changed.
-(rerunfilecheck)             Checksum: BE4082A5E4755D25747F3E4D2F50642C;630.
+(rerunfilecheck)             Checksum: AEA4B6A8AE45636C75679C2F0DFA4493;93.
 Package logreq Info: Writing requests to 'apresentacao_meio.run.xml'.
 \openout1 = `apresentacao_meio.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 69123 strings out of 476106
- 1562023 string characters out of 5793934
- 2464009 words of memory out of 5000000
- 89641 multiletter control sequences out of 15000+600000
- 689033 words of font info for 205 fonts, out of 8000000 for 9000
+ 69040 strings out of 476106
+ 1561024 string characters out of 5793934
+ 2464526 words of memory out of 5000000
+ 89601 multiletter control sequences out of 15000+600000
+ 683541 words of font info for 201 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 132i,13n,126p,1928b,2840s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 132i,13n,126p,1928b,2069s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSans-Bold.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSans-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSans-Regular.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertinust1math/LibertinusT1Math.pfb></usr/share/texlive/texmf-dist/fonts/type1/adobe/sourcecodepro/SourceCodePro-Regular.pfb>
-Output written on apresentacao_meio.pdf (14 pages, 3947437 bytes).
+Output written on apresentacao_meio.pdf (8 pages, 3939681 bytes).
 PDF statistics:
- 239 PDF objects out of 1000 (max. 8388607)
- 180 compressed objects within 2 object streams
- 36 named destinations out of 1000 (max. 500000)
- 62102 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 162 PDF objects out of 1000 (max. 8388607)
+ 109 compressed objects within 2 object streams
+ 19 named destinations out of 1000 (max. 500000)
+ 57966 words of extra memory for PDF output out of 61914 (max. 10000000)
 

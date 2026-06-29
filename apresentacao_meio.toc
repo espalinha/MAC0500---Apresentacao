@@ -1,6 +1,1 @@
 \babel@toc {english}{}\relax 
-\beamer@sectionintoc {1}{Introdução}{2}{0}{1}
-\beamer@sectionintoc {2}{Trabalhos Relacionados}{5}{0}{2}
-\beamer@sectionintoc {3}{Metodologia}{7}{0}{3}
-\beamer@sectionintoc {4}{Conclusão}{11}{0}{4}
-\beamer@sectionintoc {5}{References}{13}{0}{5}

@@ -1,0 +1,236 @@
+% Authors: Nelson Lago and Fernanda Magano
+% Modified by: Matheus Rodrigues da Silva Espalaor (2026/06/19)
+% This file is distributed under the MIT Licence
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% PREÂMBULO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% aspectratio default é 4:3;
+% as mais úteis são 169 (16:9), 1610 (16:10) e 149 (14:9)
+% A língua padrão é a última citada
+% TODO: Quando deixarmos de dar suporte a TeXLive 2023 (em 2027),
+%       eliminar a opção "hyperref" de xcolor.
+\documentclass[
+  xcolor={hyperref,svgnames,x11names,table},
+  hyperref={pdfencoding=unicode,plainpages=false,pdfpagelabels=true,breaklinks=true},
+  brazilian,english,12pt,aspectratio=149,
+]{beamer}
+
+% Vários pacotes e opções de configuração genéricos
+\usepackage{imegoodies}
+\usepackage[slides,hidelinks]{imelooks}
+
+% Diretórios onde estão as figuras; com isso, não é necessário (mas
+% é permitido) colocar o caminho completo em \includegraphics. Note
+% que a extensão nunca é necessária (mas é permitida), ou seja, o
+% resultado é o mesmo com "\includegraphics{figuras/foto.jpeg}",
+% "\includegraphics{foto.jpeg}", "\includegraphics{figuras/foto}"
+% ou "\includegraphics{foto}".
+\graphicspath{{figuras/},{fig/},{logos/},{img/},{images/},{imagens/}}
+
+% Comandos rápidos para mudar de língua:
+% \en -> muda para o inglês
+% \br -> muda para o português
+% \texten{blah} -> o texto "blah" é em inglês
+% \textbr{blah} -> o texto "blah" é em português
+\babeltags{br = brazilian, en = english}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%% COMANDOS PARA O USUÁRIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% A cada nova seção, recapitula o sumário.
+% Para desabilitar, é só comentar este trecho
+%\AtBeginSection[]{
+%  \begin{frame}<beamer>[t]{Overview}
+%    \intermezzo
+%  \end{frame}
+%}
+
+% Blocos de cor personalizada
+\newenvironment{coloredblock}[2]%
+  {
+    \setbeamercolor{block title}{fg=white,bg=#1!80!white}
+    \setbeamercolor{block body}{fg=darkgray,bg=#1!20!white}
+    \setbeamercolor{local structure}{fg=darkgray,bg=#1!20!white}
+    \begin{block}{#2}
+  }
+  {\end{block}}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%% METADADOS E SLIDE TÍTULO %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% O arquivo com os dados bibliográficos para biblatex; você pode usar
+% este comando mais de uma vez para acrescentar múltiplos arquivos
+\addbibresource{bibliografia.bib}
+
+% Este comando permite acrescentar itens à lista de referências sem incluir
+% uma referência de fato no texto (pode ser usado em qualquer lugar do texto)
+%\nocite{dbevolution, shannon, FSF}
+% Com este comando, todos os itens do arquivo .bib são incluídos na lista
+% de referências
+%\nocite{*}
+
+\title[The shortened title]{O Uso de Radiografias Panorâmicas na Elaboração de Modelos 3D}
+
+%\subtitle{The (optional) subtitle}
+
+\author[Shortened Author Names]{Matheus Rodrigues da Silva Espalaor\inst{1} \\ Prof. Dr. Roberto Hirata Jr. \\ Prof. Dr. Moacyr Novelli }
+
+\institute{\textbf{Workshop Name}\\Computer Science Department\\IME USP}
+%\institute{\textbf{Orientador:} Fulano de Tal\\
+%           Computer Science Department\\IME USP}
+
+\date{June 19, 2026}
+
+% Coloca a imagem no fundo da página de título
+\titlebgimage{\includegraphics[width=\paperwidth,height=\paperheight]%
+             {bg-ime}}
+
+% Logotipos no rodapé da página de título. Na verdade, qualquer coisa pode
+% ser colocada aqui para aparecer próximo ao final da página de título.
+% Esse material é colocado em uma minipage de largura .7\textwidth, porque
+% o pano de fundo tem um pedaço muito escuro à direita da página.
+%
+% De acordo com o manual de identidade visual, a altura do logo da USP deve
+% ser 2/3 da altura do logo do IME; o logo da USP deve ficar deslocado para
+% cima 1/6 da altura do logo do IME. As posições e tamanhos dos logos da
+% fapesp/capes/cnpq não seguem nenhuma lógica bem definida (na verdade,
+% nada está alinhado com nada!): eu (Nelson) fiz "a olho" da maneira que
+% me pareceu mais harmônica.
+\logos{%
+  \includegraphics[height=.9\baselineskip]{ime-logo}%
+  \quad\quad
+  \raisebox{.15\baselineskip}{\includegraphics[height=.6\baselineskip]{usp-logo}}%
+  %\quad\quad
+  %\raisebox{.178\baselineskip}{\includegraphics[height=.515\baselineskip]{fapesp-logo}}%
+  %\quad\quad
+  %\raisebox{-.1732\baselineskip}{\includegraphics[height=1.2\baselineskip]{capes-logo}}%
+  %\quad\quad
+  %\raisebox{.124\baselineskip}{\includegraphics[height=.6\baselineskip]{cnpq-logo}}%
+  \par
+  % Queremos que o logo cc-by fique próximo da margem direita da página, mas
+  % este material está dentro de uma minipage de largura .7\textwidth. Assim,
+  % usamos esse hspace, que "estoura" a largura da minipage para a direita.
+  \hspace{.87\paperwidth}\includegraphics[width=.05\paperwidth]{cc-by}\par
+}
+
+% Usado para criar o qrcode com o endereço da apresentação
+\qrcodeurl{http://ccsl.ime.usp.br}
+
+% Inclui ou não o qrcode no sumário da apresentação
+%\qrcodeintoc % default
+%\noqrcodeintoc
+
+% O slide de sumário pode ser dividido em colunas; o parâmetro
+% determina após qual o número da seção fazer a quebra de coluna
+% (use zero para uma coluna ou simplesmente omita este comando).
+\toccolumnsplit{5}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%% INÍCIO DA APRESENTAÇÃO %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\maketitle
+
+
+%\begin{frame}{Introdução}
+%
+%  A radiografia panorâmica é um exame odontológico rápido (leva cerca de 20s) e amplamente empregado devido ao seu baixo custo (de 120 a 250 reais em junho de 2026), facilidade de execução e ampla cobertura anatômica.  
+%
+%  \vspace{\baselineskip}
+%
+%  Em contraste, as tomografias da arcada dental levam mais tempo (5 a 10 minutos por arcada), custam mais caro (cerca de 150 reais por arcada) e as imagens precisam ser reconstruídas, o que também aumenta o tempo para o dentista ter as imagens 3D da(s) arcada(s) da(o) paciente.
+%\end{frame}
+%%
+%
+\begin{frame}{Introdução}
+  A radiografia panorâmica é um exame odontológico rápido (leva cerca de 20s) e amplamente empregado devido ao seu baixo custo (de 120 a 250 reais em junho de 2026), facilidade de execução e ampla cobertura anatômica.  
+
+  \vspace{\baselineskip}
+
+  Em contraste, as tomografias da arcada dental levam mais tempo (5 a 10 minutos por arcada), custam mais caro (cerca de 150 reais por arcada) e as imagens precisam ser reconstruídas, o que também aumenta o tempo para o dentista ter as imagens 3D da(s) arcada(s) da(o) paciente.
+  \vspace{\baselineskip}
+
+\end{frame}
+
+\begin{frame}{Introdução}
+
+
+  Para certas aplicações odontológicas, é possível gerar um modelo 3D, como na tomografia a partir de uma radiografia panorâmica, graças às redes neurais generativas.
+
+    \textbf{Objetivos}
+    \begin{itemize}
+    \item comparar pelo menos dois modelos neurais generativos para a geração de modelos 3D a partir de uma radiografia panorâmica.
+    \item usando o melhor modelo do item anterior, adaptá-lo para fazer o mesmo a partir de fotos tiradas por câmeras de celular, ou equivalente. 
+    \end{itemize}
+\end{frame}
+
+% Além destas figura, coloca uma figura de uma tomo 3D
+\begin{frame}{Introdução}
+\begin{columns}[c]
+
+\column{.33\textwidth}
+\centering
+\includegraphics[width=\linewidth]{imagens/direita.jpg}
+
+\column{.33\textwidth}
+\centering
+\includegraphics[width=\linewidth]{imagens/pan.JPG}
+
+\column{.33\textwidth}
+\centering
+\includegraphics[width=\linewidth]{imagens/o_que_temos.jpeg}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Geração de Modelos 3D a partir de Imagens 2D}
+  \begin{columns}[c] % [c] alinha as imagens verticalmente no centro
+    \column{.7\textwidth}
+    \centering
+    \includegraphics[width=\textwidth,keepaspectratio]{imagens/geration_objects.jpeg}
+
+    \column{.3\textwidth}
+    \centering
+    \includegraphics[width=\textwidth,keepaspectratio]{imagens/generation_object_2.jpeg}
+  \end{columns}
+    \cite{Hunyuan3D}
+\end{frame}
+
+\begin{frame}{Bibliografias relevantes}
+  \nocite{*}
+  \printbibliography
+  %\cite{microsoft}
+  %\cite{teethdreamer}
+  %\cite{Hunyuan3D}
+\end{frame}
+
+\begin{frame}{Resultados}
+  \textbf{TeethDreamer: 3D Teeth Reconstruction from Five Intra-oral Photographs}
+  \begin{columns}[c] % [c] alinha as imagens verticalmente no centro
+  \column{.3\textwidth}
+  \centering
+  \includegraphics[width=\textwidth,keepaspectratio]{imagens/o_que_temos.jpeg}
+  \end{columns}
+  \cite{teethdreamer}
+
+\end{frame}
+
+% adiciona um slide mostrando uma reconstrução 3D de um objeto/pessoa a partir de um conjunto de imagens. A ideia é mostrar que já se faz isso em outras áreas e, portanto, seria possível fazer para imagens odontológicas também.
+
+% Adiciona também um slide com duas, ou três referências bibliográficas que você leu
+
+% Finalmente, coloca o nome do artigo que você pegou um dos modelos e o seu melhor resultado.
+
+% Pronto, é isso. Você tem que se manter em 5 slides, não 14.
+
+
+
+\end{document}

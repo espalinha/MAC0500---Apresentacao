@@ -39,14 +39,14 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%% COMANDOS PARA O USUÁRIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% A cada nova seção, recapitula o sumário.
-% Para desabilitar, é só comentar este trecho
-\AtBeginSection[]{
-  \begin{frame}<beamer>[t]{Overview}
-    \intermezzo
-  \end{frame}
-}
-
+%% A cada nova seção, recapitula o sumário.
+%% Para desabilitar, é só comentar este trecho
+%\AtBeginSection[]{
+%  \begin{frame}<beamer>[t]{Overview}
+%    \intermezzo
+%  \end{frame}
+%}
+%
 % Blocos de cor personalizada
 \newenvironment{coloredblock}[2]%
   {
@@ -77,7 +77,7 @@
 
 %\subtitle{The (optional) subtitle}
 
-\author[Shortened Author Names]{Matheus Rodrigues da Silva Espalaor\inst{1} \\ Prof. Dr. Roberto Hirata Jr.}
+\author[Shortened Author Names]{Matheus Rodrigues da Silva Espalaor\inst{1} \\ Prof. Dr. Roberto Hirata Jr. \\ Prof. Dr. Moacyr Novelli}
 
 \institute{\textbf{Workshop Name}\\Computer Science Department\\IME USP}
 %\institute{\textbf{Orientador:} Fulano de Tal\\
@@ -138,8 +138,6 @@
 
 \maketitle
 
-\section{Introdução}
-
 \begin{frame}{Introdução}
 
 A Radiografia Panorâmica é um exame odontológico amplamente empregado devido ao seu baixo custo, facilidade de execução e ampla cobertura anatômica que oferece.
@@ -147,6 +145,8 @@ A Radiografia Panorâmica é um exame odontológico amplamente empregado devido 
 \vspace{\baselineskip}
 
 Avanços recentes em redes neurais profundas ampliaram o uso de radiografia panorâmica, em conjunto com imagens retiradas pela câmera de celular, para extração de características e padrões dentários que serão usados para a construção de modelos 3D.
+  \vspace{\baselineskip}
+O principal artigo relacionado no tema de extração de características dentárias e reconstrução 3D é o artigo \cite{teethdreamer}; \\
 
 \end{frame}
 
@@ -164,32 +164,6 @@ Avanços recentes em redes neurais profundas ampliaram o uso de radiografia pano
   \end{columns}
 \end{frame}
 
-\section{Trabalhos Relacionados}
-
-\begin{frame}{Trabalhos Relacionados}
-
-  %\begin{table}[H] % Veja comentário mais acima sobre [H]
-  %  \centering
-  %  \singlespacing\vspace{-\baselineskip}
-  %  \begin{tabular}{ccl}
-  %    \toprule
-  %    Code      & Abbreviation  & \makecell{Full\\Name} \\
-  %    \midrule
-  %    \texttt{A}  & Ala          & Alanine \\
-  %    \texttt{C}  & Cys          & Cysteine \\
-  %    ...         & ...          & ... \\
-  %    \texttt{W}  & Trp          & Tryptophan \\
-  %    \texttt{Y}  & Tyr          & Tyrosine \\
-  %    \bottomrule
-  %  \end{tabular}
-  %  \caption*{A useless table.} % Com "*", suprime a numeração
-  %\end{table}
-
-  O principal artigo relacionado no tema de extração de características dentárias e reconstrução 3D é o artigo \cite{teethdreamer}; \\
- 
-  \end{frame}
-
-\section{Metodologia}
 
 \begin{frame}{Metodologia}
 A metodologia que estamos seguindo para a construção do modelo 3D é feita da seguinte maneira:
@@ -243,7 +217,6 @@ Após a segmentação das imagens, a próxima etapa é a criação dos mapeament
 \end{frame}
 
 
-\section{Conclusão}
 \begin{frame}{Conclusão}
 O que já foi feito até agora
 \begin{itemize}
@@ -260,7 +233,6 @@ O que falta fazer
 \end{frame}
 
 
-\section{References}
 
 \begin{frame}[allowframebreaks]{References}
   \printbibliography
